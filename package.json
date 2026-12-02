@@ -6,6 +6,6 @@
     "dependencies": {
         "dompurify": "3.x",
         "vue": "3.x",
-        "vue-router": "4.x"
+        "vue-router": "5.x"
     }
 }
